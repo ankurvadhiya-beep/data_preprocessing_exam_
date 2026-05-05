@@ -1,0 +1,14 @@
+PROJECT SUMMARY
+
+This project demonstrates the process of data preprocessing using Python. 
+The dataset is cleaned and transformed to make it suitable for analysis.
+
+Main tasks performed include:
+- Handling missing data
+- Removing duplicates
+- Encoding categorical variables
+- Scaling numerical features
+
+The final output is a structured dataset ready for machine learning or statistical analysis.
+
+This project helps in understanding the importance of preprocessing in real-world data science workflows.
